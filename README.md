@@ -167,8 +167,8 @@ apt_fincare/
 
 1. Clone the repository
 ```bash
-git clone https://github.com/tarang07q/Apt_Fincare.git
-cd Apt_Fincare
+git clone https://github.com/Dushyant91/Apt-Fincare
+cd Apt-Fincare
 ```
 
 2. Install dependencies
@@ -209,7 +209,7 @@ yarn dev
 
 
 ## Contact
-Tarang Bhargava - [tarangbhargava09@gmail.com](mailto:tarangbhargava09@gmail.com)
+Dushyant Sharma - [dsharma09012003mail.com](mailto:dsharma09012003@gmail.com)
 Project Link: https://apt-fincare-4k4w.vercel.app/
 
 ## Acknowledgments
